@@ -98,6 +98,7 @@ This setup uses the **[Jonathan Terminal theme](https://github.com/ohmyzsh/ohmyz
 - **[fzf](https://github.com/junegunn/fzf)** – Fast, fuzzy command-line finder used for searching files, directories, history, and more.
 - **[stow](https://www.gnu.org/software/stow/)** – Symlink manager for organizing dotfiles and keeping configuration clean across machines.
 - **[starship](https://starship.rs/)** – A fast, minimal, highly customizable shell prompt that works with Zsh, Bash, Fish, and more.
+- **[ReMynd](https://remyndai.com)** – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 #### **Bonus:**
 
